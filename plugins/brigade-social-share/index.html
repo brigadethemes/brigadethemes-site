@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brigade Social Share Buttons – Documentation</title>
+<meta name="description" content="Fast, accessible social share buttons for WordPress: inline buttons, a floating sidebar and privacy-friendly click analytics. No jQuery, no third-party scripts, no cookies.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://brigadethemes.com/plugins/brigade-social-share/">
+<link rel="icon" href="assets/img/icon-256x256.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to the documentation</a>
+<div class="shell">
+
+  <aside class="side" id="side">
+    <a class="brand" href="#top">
+      <img src="assets/img/icon-256x256.png" alt="" width="36" height="36">
+      <span><strong>Brigade Social Share</strong><span>Documentation</span></span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="toc">
+      Contents
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+    </button>
+    <nav class="toc" id="toc" aria-label="Contents">
+      <div class="toc-group">Start</div>
+      <a href="#what">What it does</a>
+      <a href="#install">Install</a>
+      <a href="#getting-started">Getting started</a>
+      <div class="toc-group">Dashboard</div>
+      <a href="#overview">Overview</a>
+      <a href="#networks">Networks</a>
+      <a href="#custom">Custom buttons</a>
+      <a href="#placements">Placements</a>
+      <a href="#design">Design &amp; presets</a>
+      <a href="#rules">Display rules</a>
+      <a href="#tools">Tools</a>
+      <div class="toc-group">Content</div>
+      <a href="#per-post">Per-post settings</a>
+      <a href="#block">Block &amp; shortcode</a>
+      <div class="toc-group">Reference</div>
+      <a href="#privacy">Privacy</a>
+      <a href="#hooks">Hooks for developers</a>
+      <a href="#faq">FAQ</a>
+      <a href="pro/">Brigade Share Pro</a>
+    </nav>
+    <button class="theme-btn" type="button" id="theme-btn" aria-label="Switch light or dark theme">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <span id="theme-label">Theme</span>
+    </button>
+  </aside>
+
+  <main id="content">
+    <div class="wrap" id="top">
+
+      <header class="hero">
+        <span class="eyebrow">WordPress plugin · Version 1.0.0</span>
+        <h1>Brigade Social Share Buttons</h1>
+        <p>Share buttons that stay fast. Inline buttons, a floating sidebar and click analytics stored on your own site. No jQuery, no third-party scripts, no cookies.</p>
+        <div class="badges">
+          <span class="badge">WordPress 6.4+</span>
+          <span class="badge">PHP 7.4+</span>
+          <span class="badge">GPLv2 or later</span>
+          <span class="badge">Free</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-coral" href="#install">Install</a>
+          <a class="btn btn-glass" href="#getting-started">Get started</a>
+          <a class="btn btn-glass" href="pro/">See Pro</a>
+        </div>
+      </header>
+
+      <section class="doc" id="what">
+        <span class="eyebrow">Start</span>
+        <h2>What it does</h2>
+        <p class="lead">Brigade Social Share adds share buttons to your posts without slowing them down. Buttons are plain links and a few lines of CSS: nothing loads from a social network until a visitor chooses to share.</p>
+        <div class="grid">
+          <div class="feature">
+            <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></span>
+            <strong>14 networks</strong>
+            <span>Facebook, X, LinkedIn, WhatsApp, Pinterest, Reddit, Telegram, Threads, Bluesky, Mastodon, Email, Copy link, Print and the phone’s share sheet.</span>
+          </div>
+          <div class="feature">
+            <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
+            <strong>Lightweight</strong>
+            <span>About 2.5 KB of CSS and 2.5 KB of JavaScript, gzipped. No layout shift.</span>
+          </div>
+          <div class="feature">
+            <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15v2M11 11v6M15 7v10M19 12v5"/></svg></span>
+            <strong>Private click analytics</strong>
+            <span>Clicks per post, network and day, stored on your site. No IP addresses, user IDs or cookies.</span>
+          </div>
+          <div class="feature">
+            <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="7.5" r="1.2"/><path d="M8 10.5h8M12 10.5v3.5l-2.5 4M12 14l2.5 4"/></svg></span>
+            <strong>Accessible</strong>
+            <span>Real links and buttons, labels for icon-only buttons, visible focus, 4.5:1 contrast, and no motion for visitors who prefer less.</span>
+          </div>
+        </div>
+        <figure>
+          <img src="assets/img/screenshot-6.png" alt="A blog post with inline share buttons under the text and a floating share sidebar on the left." width="1440" height="900" loading="lazy">
+          <figcaption>Inline buttons and the floating sidebar on a post (Twenty Twenty-Five theme).</figcaption>
+        </figure>
+      </section>
+
+      <section class="doc" id="install">
+        <span class="eyebrow">Start</span>
+        <h2>Install</h2>
+        <ol class="steps">
+          <li>In WordPress, go to <strong>Plugins → Add New</strong> and search for <strong>Brigade Social Share</strong>, or click <strong>Upload Plugin</strong> and choose <code>brigade-social-share.zip</code>.</li>
+          <li>Click <strong>Install Now</strong>, then <strong>Activate</strong>.</li>
+          <li>Open <strong>Brigade Share</strong> in the admin menu.</li>
+        </ol>
+        <p>Needs WordPress 6.4 or newer and PHP 7.4 or newer.</p>
+      </section>
+
+      <section class="doc" id="getting-started">
+        <span class="eyebrow">Start</span>
+        <h2>Getting started</h2>
+        <p>Inline buttons are on under every post as soon as you activate the plugin. To make them yours:</p>
+        <ol class="steps">
+          <li><strong>Networks</strong>: turn on the networks you want and drag them into order.</li>
+          <li><strong>Design</strong>: pick a preset, then change anything you like. The preview shows exactly what visitors get.</li>
+          <li><strong>Placements</strong>: choose above or below the content, and turn on the floating sidebar if you want one.</li>
+        </ol>
+        <div class="callout">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01"/><path d="M11 12h1v4h1"/></svg>
+          <p><strong>There is no Save button.</strong> Every change saves on its own. The header shows “Saving…”, then “All changes saved”. If a save fails, the change is undone and a <strong>Retry</strong> button appears.</p>
+        </div>
+      </section>
+
+      <section class="doc" id="overview">
+        <span class="eyebrow">Dashboard</span>
+        <h2>Overview</h2>
+        <p>Share clicks for the period you pick: totals, clicks by day, clicks by network and your most shared posts, plus a short setup checklist.</p>
+        <figure>
+          <img src="assets/img/screenshot-1.png" alt="The Overview screen with click totals, a chart of clicks by day, clicks by network and top posts." width="1440" height="900" loading="lazy">
+          <figcaption>Overview: share clicks by day, network and post.</figcaption>
+        </figure>
+      </section>
+
+      <section class="doc" id="networks">
+        <span class="eyebrow">Dashboard</span>
+        <h2>Networks</h2>
+        <p>Turn networks on in the grid on the left. They appear in <strong>Your buttons</strong> on the right, where you can drag them into order, give one a different label, or show it only on desktop or only on phones.</p>
+        <ul>
+          <li><strong>Visible buttons before More</strong>: the rest go into a <strong>More</strong> button that opens a share sheet.</li>
+          <li><strong>Mastodon</strong> asks the visitor for their server once and remembers it on their device.</li>
+          <li><strong>Native share</strong> uses the phone’s own share sheet and only shows on devices that have one.</li>
+        </ul>
+        <figure>
+          <img src="assets/img/screenshot-2.png" alt="The Networks screen with a grid of network toggles and the Your buttons list." width="1440" height="900" loading="lazy">
+          <figcaption>Networks: turn networks on and drag them into order.</figcaption>
+        </figure>
+      </section>
+
+      <section class="doc" id="custom">
+        <span class="eyebrow">Dashboard</span>
+        <h2>Custom buttons</h2>
+        <p>Click <strong>Add custom button</strong> on the Networks screen to add a site that isn’t in the list.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">Field</th><th scope="col">What it does</th></tr></thead>
+            <tbody>
+              <tr><td>Name and label</td><td>The name screen readers hear and the text on the button.</td></tr>
+              <tr><td>Share link</td><td>The address to open. Insert <code>{url}</code>, <code>{title}</code>, <code>{excerpt}</code> or <code>{image}</code>; each is encoded for you. Only <code>https</code>, <code>http</code>, <code>mailto</code>, <code>sms</code> and <code>tel</code> links are allowed.</td></tr>
+              <tr><td>Icon</td><td>Upload an SVG (scripts and outside references are removed) or use letters.</td></tr>
+              <tr><td>Color</td><td>If white text would be hard to read on it, a darker shade that passes 4.5:1 is suggested.</td></tr>
+              <tr><td>Opens in</td><td>A popup, a new tab or the same tab.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc" id="placements">
+        <span class="eyebrow">Dashboard</span>
+        <h2>Placements</h2>
+        <p>Each placement has an on/off switch and a <strong>Configure</strong> panel. A placement can use your main networks and design, or its own.</p>
+        <h3>Inline buttons</h3>
+        <p>Above the content, below it (the default) or both, with an optional <strong>Heading</strong> such as “Share this article”, on the post types you choose.</p>
+        <h3>Floating sidebar</h3>
+        <p>A column of buttons on the left or right edge. It slides in after the visitor scrolls past <strong>Show after scrolling</strong> (200px by default) and is hidden on screens narrower than <strong>Hide below</strong> (1024px by default). With <strong>Never overlap the content</strong> on, it only shows when there is room beside the text. It can also show the total share clicks on top.</p>
+        <figure>
+          <img src="assets/img/screenshot-5.png" alt="The Placements screen with Inline buttons and Floating sidebar cards." width="1440" height="900" loading="lazy">
+          <figcaption>Placements: inline buttons and a floating sidebar, each with its own settings.</figcaption>
+        </figure>
+      </section>
+
+      <section class="doc" id="design">
+        <span class="eyebrow">Dashboard</span>
+        <h2>Design &amp; presets</h2>
+        <p>Start from one of 6 presets: <strong>Classic</strong>, <strong>Minimal icons</strong>, <strong>Bubbles</strong>, <strong>Outline</strong>, <strong>Monochrome</strong> and <strong>Full width</strong>. A preset only sets design options, and you can change any of them afterwards.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">Option</th><th scope="col">Choices</th></tr></thead>
+            <tbody>
+              <tr><td>Shape</td><td>Square, rounded, circle, pill</td></tr>
+              <tr><td>Size</td><td>Small, medium, large</td></tr>
+              <tr><td>Style</td><td>Solid, outline, minimal, tint, tiles</td></tr>
+              <tr><td>Layout</td><td>Natural width, or fill the row</td></tr>
+              <tr><td>Colors</td><td>Each network’s own color, one custom color, or monochrome</td></tr>
+              <tr><td>Hover effect</td><td>Lift, darken, grow, shine, none</td></tr>
+              <tr><td>Animation</td><td>None, subtle (default), lively. Visitors who prefer reduced motion get none.</td></tr>
+              <tr><td>Labels</td><td>Icon and label, or icon only</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="shots">
+          <figure>
+            <img src="assets/img/screenshot-3.png" alt="The Design screen with options on the left and a live preview on the right." width="1440" height="900" loading="lazy">
+            <figcaption>Design options with the live preview.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/img/screenshot-4.png" alt="The preset picker with six preset cards." width="1440" height="900" loading="lazy">
+            <figcaption>The 6 presets.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="doc" id="rules">
+        <span class="eyebrow">Dashboard</span>
+        <h2>Display rules</h2>
+        <p>Rules for where the automatic placements appear. Blocks and shortcodes always show.</p>
+        <ul>
+          <li>Post types.</li>
+          <li>Exclude categories, tags or individual posts by ID.</li>
+          <li>Hide on the home page, archives and search results (all on by default).</li>
+          <li>Minimum word count, to skip very short posts.</li>
+          <li>Hide for logged-in users with certain roles.</li>
+        </ul>
+      </section>
+
+      <section class="doc" id="tools">
+        <span class="eyebrow">Dashboard</span>
+        <h2>Tools</h2>
+        <ul>
+          <li><strong>Export</strong> settings to a JSON file, and <strong>import</strong> them on another site.</li>
+          <li><strong>Reset</strong> everything to the defaults.</li>
+          <li><strong>Debug info</strong> to copy into a support request.</li>
+          <li><strong>Delete all data on uninstall</strong>: off by default, so settings and click history survive deleting and reinstalling the plugin.</li>
+        </ul>
+      </section>
+
+      <section class="doc" id="per-post">
+        <span class="eyebrow">Content</span>
+        <h2>Per-post settings</h2>
+        <p>In the block editor, open the <strong>Brigade Share</strong> panel in the post sidebar to:</p>
+        <ul>
+          <li>Hide share buttons on this post.</li>
+          <li>Set a custom share title, description and image.</li>
+          <li>Choose a Pinterest image.</li>
+          <li>Write custom post text for X.</li>
+        </ul>
+      </section>
+
+      <section class="doc" id="block">
+        <span class="eyebrow">Content</span>
+        <h2>Block &amp; shortcode</h2>
+        <p>To put buttons anywhere, add the <strong>Share Buttons</strong> block, or use the shortcode:</p>
+<pre><code>[brigade_share networks="facebook,x,whatsapp,copy" title="Share this"]</code></pre>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">Attribute</th><th scope="col">Use</th></tr></thead>
+            <tbody>
+              <tr><td><code>networks</code></td><td>Comma-separated network IDs. Leave out to use your main list.</td></tr>
+              <tr><td><code>title</code></td><td>Text above the buttons.</td></tr>
+              <tr><td><code>post_id</code></td><td>Share a different post.</td></tr>
+              <tr><td><code>preset</code></td><td><code>classic</code>, <code>minimal</code>, <code>bubbles</code>, <code>outline</code>, <code>monochrome</code>, <code>full-width</code></td></tr>
+              <tr><td><code>shape</code>, <code>size</code>, <code>style</code>, <code>layout</code>, <code>colors</code>, <code>color</code>, <code>hover</code>, <code>animation</code>, <code>labels</code></td><td>Override one design option, with the values from the Design table above.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc" id="privacy">
+        <span class="eyebrow">Reference</span>
+        <h2>Privacy</h2>
+        <div class="card">
+          <p>Share buttons are plain links. Nothing is loaded from Facebook, X or any other network until a visitor clicks a button.</p>
+          <p>The click counter stores one number per post, network and day in your own database. It stores no IP address, user ID or cookie, and sends nothing to us or anyone else. Click history is kept until you delete it.</p>
+          <p>The plugin adds suggested text to <strong>Settings → Privacy</strong> for your privacy policy.</p>
+        </div>
+      </section>
+
+      <section class="doc" id="hooks">
+        <span class="eyebrow">Reference</span>
+        <h2>Hooks for developers</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">Hook</th><th scope="col">Type</th><th scope="col">Use</th></tr></thead>
+            <tbody>
+              <tr><td><code>brigade_share_networks</code></td><td>filter</td><td>Add, remove or change networks</td></tr>
+              <tr><td><code>brigade_share_presets</code></td><td>filter</td><td>Add or change design presets</td></tr>
+              <tr><td><code>brigade_share_display</code></td><td>filter</td><td>Final say on whether a placement shows <code>( $show, $placement, $post )</code></td></tr>
+              <tr><td><code>brigade_share_render</code></td><td>filter</td><td>The finished button markup</td></tr>
+              <tr><td><code>brigade_share_page_needs_assets</code></td><td>filter</td><td>Load the CSS and JS on a page that has no placement</td></tr>
+              <tr><td><code>brigade_share_custom_limit</code></td><td>filter</td><td>Most custom buttons allowed (default 100)</td></tr>
+              <tr><td><code>brigade_share_analytics_retention_days</code></td><td>filter</td><td>Delete clicks older than this many days (default 0: keep all)</td></tr>
+              <tr><td><code>brigade_share_track_limit</code></td><td>filter</td><td>Click requests allowed per visitor per 10 minutes</td></tr>
+              <tr><td><code>brigade_share_sanitize_settings</code></td><td>filter</td><td>Settings after they are cleaned, before saving</td></tr>
+            </tbody>
+          </table>
+        </div>
+<pre><code>// Example: never show the floating sidebar on pages.
+add_filter( 'brigade_share_display', function ( $show, $placement, $post ) {
+	return ( 'sidebar' === $placement &amp;&amp; is_page() ) ? false : $show;
+}, 10, 3 );</code></pre>
+      </section>
+
+      <section class="doc" id="faq">
+        <span class="eyebrow">Reference</span>
+        <h2>FAQ</h2>
+        <h4>Does it load scripts from Facebook, X or other networks?</h4>
+        <p>No. A network only opens when a visitor clicks its button.</p>
+        <h4>Will it slow my site down?</h4>
+        <p>The CSS and JavaScript are about 5 KB together, gzipped, and only load on pages that show buttons. There is no jQuery.</p>
+        <h4>Does it work with caching plugins?</h4>
+        <p>Yes. The click counter doesn’t need a nonce, so it works on cached pages.</p>
+        <h4>Is anything locked in the free plugin?</h4>
+        <p>No. Everything in this documentation is free, with unlimited custom buttons. <a href="pro/">Brigade Share Pro</a> is a separate add-on with extra placements and tools.</p>
+        <h4>What happens to my data when I uninstall?</h4>
+        <p>Settings and click history are kept unless you turn on <strong>Delete all data on uninstall</strong> in Tools.</p>
+      </section>
+
+      <footer class="foot">
+        <p>Brigade Social Share by <a href="https://brigadethemes.com/">Brigade Themes</a> · Licensed GPLv2 or later · Questions: <a href="mailto:brigadethemes@gmail.com">brigadethemes@gmail.com</a></p>
+      </footer>
+    </div>
+  </main>
+</div>
+<script src="assets/site.js"></script>
+</body>
+</html>
