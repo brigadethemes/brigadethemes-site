@@ -178,3 +178,22 @@ pre code { padding: 0; border: 0; background: none; }
   main { padding-top: 20px; }
 }
 @media print { .side { display: none; } .shell { display: block; } body { background: #fff; } .card, .feature { box-shadow: none; } }
+
+/* Pricing */
+.plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 22px 0; align-items: stretch; }
+.plan { position: relative; display: flex; flex-direction: column; padding: 24px; border-radius: var(--r); background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow); }
+.plan.is-featured { border: 2px solid var(--coral); }
+.plan .tag { position: absolute; top: -13px; left: 24px; height: 26px; padding: 0 11px; border-radius: 999px; display: inline-flex; align-items: center; font-size: 12.5px; font-weight: 700; background: #f26440; color: #1b1c2e; }
+.plan h3 { margin: 0 0 4px; font-size: 20px; }
+.plan .sites { margin: 0; font-size: 14.5px; color: var(--body); }
+.plan .price { margin: 18px 0 2px; font-size: 42px; font-weight: 800; line-height: 1; letter-spacing: -0.02em; color: var(--ink); }
+.plan .price small { font-size: 16px; font-weight: 600; color: var(--body); letter-spacing: 0; }
+.plan .per { margin: 0 0 18px; font-size: 14px; color: var(--body); }
+.plan ul { list-style: none; padding: 0; margin: 0 0 22px; font-size: 15px; }
+.plan li { position: relative; padding-left: 26px; margin: 8px 0; }
+.plan li::before { content: ""; position: absolute; left: 2px; top: 6px; width: 12px; height: 7px; border-left: 2px solid var(--ok); border-bottom: 2px solid var(--ok); transform: rotate(-45deg); }
+.plan .btn { margin-top: auto; justify-content: center; }
+.btn-outline { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+.btn-outline:hover { border-color: var(--coral); color: var(--coral-text); }
+.trust { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 6px 0 0; padding: 0; list-style: none; font-size: 14.5px; color: var(--body); }
+.trust li { margin: 0; }
